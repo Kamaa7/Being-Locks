@@ -6,7 +6,6 @@ function App() {
                 <Hero />
                 <Products />
                 <About />
-                <Reviews />
                 <Contact />
                 <Footer />
             </div>
